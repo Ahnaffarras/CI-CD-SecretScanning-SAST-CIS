@@ -1,0 +1,32 @@
+title = "Gitleaks Custom Config"
+
+# Mewarisi seluruh default ruleset bawaan gitleaks (ratusan pattern: AWS key,
+# GitHub token, Stripe key, private key, JWT, dll), lalu menambahkan
+# pengecualian (allowlist) khusus project ini di bawah.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "False positive yang sudah diverifikasi aman untuk diabaikan"
+
+# Path/folder yang dilewati saat scanning.
+paths = [
+  '''\.lock$''',
+  '''(.*?)(jpg|jpeg|png|gif|ico|woff|woff2|ttf|pdf)$''',
+  '''node_modules/''',
+  '''vendor/''',
+  '''dist/''',
+  '''build/''',
+  '''\.min\.js$''',
+]
+
+# Regex tambahan untuk pola yang ingin diabaikan secara global (opsional).
+# regexTarget = "match"
+# regexes = [
+#   '''example-false-positive-pattern''',
+# ]
+
+# Untuk mengabaikan SATU baris kode tertentu (bukan seluruh file), gunakan
+# inline comment langsung di baris tersebut, contoh:
+#
+#   const demoKey = "sk_test_xxxxxx" // gitleaks:allow

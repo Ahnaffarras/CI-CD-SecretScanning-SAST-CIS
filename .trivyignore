@@ -1,0 +1,11 @@
+# .trivyignore
+# Daftar CVE ID yang sengaja diabaikan (misal: sudah dinilai risikonya rendah,
+# tidak ada fix dari upstream, atau tidak relevan dengan cara package dipakai).
+#
+# Format: satu CVE per baris. Tambahkan komentar alasan + tanggal review
+# supaya mudah diaudit ulang nanti. Opsional: tambahkan exp:YYYY-MM-DD agar
+# baris otomatis tidak berlaku lagi setelah tanggal tersebut.
+#
+# Contoh:
+# CVE-2023-12345 exp:2026-12-31  # menunggu rilis upstream, sudah ada mitigasi WAF
+# CVE-2024-00001                # false positive, dikonfirmasi tidak exploitable di context kita

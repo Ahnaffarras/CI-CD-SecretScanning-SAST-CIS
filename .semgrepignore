@@ -1,0 +1,19 @@
+# Folder/file yang dilewati Semgrep saat scanning.
+# Sesuaikan dengan struktur project masing-masing.
+
+node_modules/
+vendor/
+dist/
+build/
+out/
+.next/
+.nuxt/
+target/
+__pycache__/
+*.min.js
+*.lock
+*.generated.*
+test/fixtures/
+tests/fixtures/
+**/*_test.go
+**/*.test.ts
